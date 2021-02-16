@@ -1,5 +1,6 @@
 ## new migration
 
 ```
-migrate create -ext sql -dir db/migrations -seq create_displays
+sql-migrate new create_display
+migrate -path database/migrations -database ./database/db/dev.db up 1
 ```
